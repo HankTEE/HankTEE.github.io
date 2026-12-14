@@ -15,4 +15,4 @@ Mother Board Recap![NB IMG Error]({{ '/Assets/Board-Recap.jpg' | relative_url }}
 PS2 gutted ![NB IMG Error]({{ '/Assets/Gutted.jpg' | relative_url }})
 DOS boot ![NB IMG Error]({{ '/Assets/Boot.jpg' | relative_url }})
 Borderlands C++ ![NB IMG Error]({{ '/Assets/Borderlands.jpg' | relative_url }})
-PS2 and Reference Disk ![NB IMG Error]({{ '/Assets/REF-Disk.jpg' | relative_url }})
+PS2 and Reference Disk ![NB IMG Error]({{ '/Assets/Ref-Disk.jpg' | relative_url }})
