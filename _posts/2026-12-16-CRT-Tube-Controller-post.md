@@ -17,6 +17,6 @@ The bad thing about this CRT is that it is missing the deflection yoke which I'l
 CRT pinout ![IMG Error]({{ '/Assets/CRT-pinout.jpg' | relative_url }})
 Very detailed schematic ![IMG Error]({{ '/Assets/CRT-schematic.jpg' | relative_url }})
 Side view, you can see the bias and ZVS boards ![IMG Error]({{ '/Assets/CRT-side.jpg' | relative_url }})
-The transformer with electrical tape is the 215V, and the other one powers the filament and ZVS board ![IMG Error]({{ '/Assets/CRT-back.jpg' | relative_url }})
-Front view ![IMG Error]({{ '/Assets/CRT-front.jpg' | relative_url }})
+The transformer with electrical tape is the 215V, and the other one powers the filament and ZVS board ![IMG Error]({{ '/Assets/CRT-Back.jpg' | relative_url }})
+Front view ![IMG Error]({{ '/Assets/CRT-Front.jpg' | relative_url }})
 The dot ![IMG Error]({{ '/Assets/CRT-dot.jpg' | relative_url }})
